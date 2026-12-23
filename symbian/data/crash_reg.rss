@@ -1,0 +1,5 @@
+#include <appinfo.rh>
+#include <crash.rsg>
+UID2 KUidAppRegistrationResourceFile
+UID3 0xE0A7B00D
+RESOURCE APP_REGISTRATION_INFO { app_file = "crash"; localisable_resource_file = "\\resource\\apps\\crash"; localisable_resource_id = R_CRASH_INFO; }
